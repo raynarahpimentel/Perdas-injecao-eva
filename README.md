@@ -49,7 +49,7 @@ Power Query (limpeza), DAX (medidas) e Power BI (painel).
 |---|---|---|
 | Listar as falhas repetidas e criar um plano de manutenção preventiva | Manutenção | Horas de parada corretiva por mês |
 | Conferir o apontamento antes do lançamento no sistema, começando pelo turno C | Líderes de turno | Divergência por semana |
-| Levantar e comparar as causas de refugo dos turnos | Coordenadores e líderes | Refugo por turno por mês |
+| Levantar e comparar as causas de refugo dos turnos | Coordenadores e líderes | Refugo por turno e mês |
 
 ## Limitações
 Os dados são simulados, com erros e padrões inseridos de propósito. Eles mostram diferenças entre turnos, mas não explicam as causas. A base não registra o motivo do refugo. Projeto produzido com apoio de IA.
